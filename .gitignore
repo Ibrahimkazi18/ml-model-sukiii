@@ -1,0 +1,5 @@
+venv
+
+__pycache__
+
+ai_companion_dataset.csv

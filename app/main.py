@@ -19,9 +19,9 @@ app.add_middleware(
 
 # Load model and preprocessors
 print("📂 Loading model and preprocessors...")
-model = joblib.load("ai_companion_model.pkl")
-tfidf = joblib.load("tfidf.pkl")
-encoder = joblib.load("encoder.pkl")
+model = joblib.load("app/model/ai_companion_model.pkl")
+tfidf = joblib.load("app/model/tfidf.pkl")
+encoder = joblib.load("app/model/encoder.pkl")
 
 # Define input schema
 class MessageInput(BaseModel):
